@@ -1,0 +1,488 @@
+1
+00:00:00,000 --> 00:00:05,000
+Someone types: Plan a three-day trip to Goa on a student budget.
+
+2
+00:00:05,333 --> 00:00:09,233
+In seconds, a computer writes a full plan, day by day.
+
+3
+00:00:09,533 --> 00:00:14,100
+But this computer has never been to Goa. It has never eaten a meal.
+
+4
+00:00:14,167 --> 00:00:15,467
+So how did it know?
+
+5
+00:00:16,000 --> 00:00:18,167
+By the end of this video, you'll know.
+
+6
+00:00:19,233 --> 00:00:25,233
+Hi everyone, I'm Gautam, a software engineer with about two years in the industry.
+
+7
+00:00:25,500 --> 00:00:28,633
+When I started, AI confused me too.
+
+8
+00:00:28,933 --> 00:00:32,267
+Explanations were either full of math or too shallow.
+
+9
+00:00:32,367 --> 00:00:36,867
+So this is the series I wish I'd had: AI Explained From Zero.
+
+10
+00:00:36,967 --> 00:00:42,633
+No complicated math, no coding, just simple language and real examples.
+
+11
+00:00:43,233 --> 00:00:47,733
+Today: what AI is, how machines learn, how the big terms connect,
+
+12
+00:00:47,833 --> 00:00:50,600
+and what AI cannot do. Let's begin.
+
+13
+00:00:51,233 --> 00:00:55,367
+First, what is intelligence? Think about a normal day.
+
+14
+00:00:55,533 --> 00:00:57,367
+You recognize a friend's face.
+
+15
+00:00:57,533 --> 00:01:02,167
+You understand what your mother says, even when she's shouting from the kitchen.
+
+16
+00:01:02,267 --> 00:01:06,267
+You decide which road to take. And you learn from your mistakes.
+
+17
+00:01:07,467 --> 00:01:10,333
+Recognizing, understanding, deciding, learning.
+
+18
+00:01:10,533 --> 00:01:15,333
+For a long time, computers could only follow exact instructions.
+
+19
+00:01:15,367 --> 00:01:17,133
+Very fast, but very obedient.
+
+20
+00:01:17,167 --> 00:01:20,600
+Artificial intelligence tries to change that.
+
+21
+00:01:20,867 --> 00:01:25,500
+Artificial intelligence is the field of building computer systems
+
+22
+00:01:25,533 --> 00:01:29,233
+that can do tasks that normally need human intelligence,
+
+23
+00:01:29,267 --> 00:01:34,767
+such as recognizing images, understanding language and making decisions.
+
+24
+00:01:34,967 --> 00:01:39,700
+Notice that AI is a field, not one robot or one app.
+
+25
+00:01:39,733 --> 00:01:44,533
+And a calculator is not AI, because it follows a fixed recipe.
+
+26
+00:01:44,633 --> 00:01:49,000
+AI is for tasks where nobody can easily write that recipe.
+
+27
+00:01:49,933 --> 00:01:53,333
+You've probably used AI today without noticing.
+
+28
+00:01:53,900 --> 00:01:56,167
+Face unlock recognizes you.
+
+29
+00:01:56,233 --> 00:01:57,867
+Your email catches spam.
+
+30
+00:01:58,067 --> 00:02:00,133
+YouTube predicts what you'll watch.
+
+31
+00:02:00,267 --> 00:02:01,800
+Maps guesses the traffic.
+
+32
+00:02:01,967 --> 00:02:04,233
+Your keyboard suggests the next word.
+
+33
+00:02:04,633 --> 00:02:07,767
+But how do you teach a machine to recognize a face?
+
+34
+00:02:07,967 --> 00:02:10,267
+Let's try something simpler: a cat.
+
+35
+00:02:10,933 --> 00:02:17,100
+Write instructions so a computer can look at any photo and say: cat, or not cat.
+
+36
+00:02:17,433 --> 00:02:21,933
+Easy? A cat has four legs, fur, pointy ears and whiskers.
+
+37
+00:02:21,967 --> 00:02:26,833
+Now here's a dog. Four legs, fur, pointy ears, whiskers.
+
+38
+00:02:26,867 --> 00:02:28,933
+Our program says cat. Wrong.
+
+39
+00:02:29,367 --> 00:02:35,233
+So we add more rules. Then comes a cat curled up asleep, with no legs visible.
+
+40
+00:02:35,367 --> 00:02:38,067
+Not a cat, says the program. Wrong again.
+
+41
+00:02:38,433 --> 00:02:44,767
+A cat in the dark, a cartoon cat, a cat behind a sofa. Every photo breaks a rule.
+
+42
+00:02:45,200 --> 00:02:50,033
+Early AI often worked this way. It did well where rules are clear:
+
+43
+00:02:50,067 --> 00:02:56,533
+in 1997, IBM's Deep Blue beat world chess champion Garry Kasparov.
+
+44
+00:02:56,567 --> 00:03:01,233
+But for faces, voices and cats, nobody could write enough rules.
+
+45
+00:03:01,400 --> 00:03:05,333
+So researchers asked: what if we just show the computer cats?
+
+46
+00:03:06,267 --> 00:03:09,767
+Nobody gives a small child a rule book for cats.
+
+47
+00:03:09,933 --> 00:03:14,167
+The child sees a cat and hears “cat”, sees a dog and hears “dog”.
+
+48
+00:03:14,400 --> 00:03:16,833
+After enough examples, something clicks.
+
+49
+00:03:17,300 --> 00:03:23,633
+Machine learning is a way of building AI where the computer learns patterns from examples,
+
+50
+00:03:23,700 --> 00:03:27,600
+instead of following rules a programmer wrote by hand.
+
+51
+00:03:28,000 --> 00:03:32,300
+We collect thousands of photos, each marked cat or not cat.
+
+52
+00:03:32,333 --> 00:03:34,500
+At first the computer guesses randomly.
+
+53
+00:03:34,533 --> 00:03:41,167
+Every time it's wrong, it adjusts itself a tiny bit, until it finds patterns on its own.
+
+54
+00:03:41,633 --> 00:03:45,867
+Four words to remember. Data: the examples, here the photos.
+
+55
+00:03:46,267 --> 00:03:48,467
+Label: the right answer on each one.
+
+56
+00:03:48,533 --> 00:03:50,467
+Training: learning from the data.
+
+57
+00:03:50,600 --> 00:03:54,933
+Model: what you get at the end, a learned recipe for spotting cats.
+
+58
+00:03:55,233 --> 00:03:57,933
+Give it a new photo, and it makes a prediction.
+
+59
+00:03:58,800 --> 00:04:01,733
+This is the most important idea today.
+
+60
+00:04:02,067 --> 00:04:08,133
+In traditional programming, you give the computer rules and data, and it gives you answers.
+
+61
+00:04:08,367 --> 00:04:13,567
+In machine learning, you give it data and answers, and it figures out the rules.
+
+62
+00:04:14,000 --> 00:04:17,933
+Rules in, answers out, becomes answers in, rules out.
+
+63
+00:04:18,367 --> 00:04:23,933
+To a computer, a photo is just millions of tiny coloured dots called pixels,
+
+64
+00:04:23,967 --> 00:04:29,567
+and each dot is a few numbers. Finding a cat in all those numbers is hard.
+
+65
+00:04:29,933 --> 00:04:35,567
+Deep learning is a type of machine learning that uses neural networks with many layers
+
+66
+00:04:35,600 --> 00:04:40,900
+to learn complex patterns, like those in images, sound and language.
+
+67
+00:04:41,233 --> 00:04:48,167
+A neural network is loosely inspired by the brain: lots of small units connected together.
+
+68
+00:04:48,200 --> 00:04:53,333
+The first layers notice edges. The next combine them into curves and corners.
+
+69
+00:04:53,533 --> 00:04:55,633
+Then come ears, eyes and a nose.
+
+70
+00:04:55,667 --> 00:04:59,467
+The last layers put it together: that's a cat face.
+
+71
+00:05:00,133 --> 00:05:04,433
+Nobody programs these layers. The network learns them during training.
+
+72
+00:05:04,467 --> 00:05:06,833
+And deep just means many layers.
+
+73
+00:05:07,933 --> 00:05:10,300
+So far we've asked, is this a cat?
+
+74
+00:05:10,333 --> 00:05:13,367
+But what if you say, draw me a cat wearing sunglasses?
+
+75
+00:05:13,867 --> 00:05:17,200
+Now the AI isn't recognizing. It's creating.
+
+76
+00:05:17,667 --> 00:05:24,833
+Generative AI is AI that creates new content, such as text, images, audio or code,
+
+77
+00:05:24,867 --> 00:05:29,167
+based on patterns it learned from huge numbers of examples.
+
+78
+00:05:29,433 --> 00:05:35,133
+A model that has studied millions of cat pictures knows what cats tend to look like,
+
+79
+00:05:35,167 --> 00:05:37,033
+so it can produce a new one.
+
+80
+00:05:37,067 --> 00:05:43,300
+A model that has read enormous amounts of text knows how words tend to follow each other.
+
+81
+00:05:43,633 --> 00:05:46,967
+That is a large language model, or LLM:
+
+82
+00:05:47,000 --> 00:05:52,200
+a generative AI trained on huge amounts of text to predict the next word.
+
+83
+00:05:52,233 --> 00:05:56,100
+ChatGPT and Claude are built on LLMs.
+
+84
+00:05:56,433 --> 00:06:00,400
+That answers our Goa question. The chatbot never went there,
+
+85
+00:06:00,433 --> 00:06:06,133
+but it learned from text written by people who did, and builds the plan one word at a time.
+
+86
+00:06:07,067 --> 00:06:08,433
+Here's the whole map.
+
+87
+00:06:09,067 --> 00:06:12,867
+AI is the big circle, and even our rule book counts.
+
+88
+00:06:12,933 --> 00:06:14,933
+Inside it is machine learning.
+
+89
+00:06:14,967 --> 00:06:16,533
+Inside that is deep learning.
+
+90
+00:06:16,567 --> 00:06:22,267
+And inside that is generative AI, where ChatGPT and Claude live.
+
+91
+00:06:22,733 --> 00:06:29,033
+All generative AI is AI, but not all AI is generative. Take a screenshot.
+
+92
+00:06:30,133 --> 00:06:32,033
+Is AI smarter than us?
+
+93
+00:06:32,533 --> 00:06:38,933
+Most AI today is narrow AI, built for a specific task or a limited set of tasks.
+
+94
+00:06:39,133 --> 00:06:44,200
+A chess engine can beat any human, but can't tell you if a photo has a cat.
+
+95
+00:06:44,700 --> 00:06:48,900
+Chatbots are much broader, yet still make surprising mistakes.
+
+96
+00:06:49,067 --> 00:06:53,733
+Artificial general intelligence, or AGI, is a hypothetical AI
+
+97
+00:06:53,767 --> 00:06:58,233
+that could learn and do any intellectual task a human can.
+
+98
+00:06:58,300 --> 00:07:03,100
+It does not exist yet, and experts disagree on when, or whether, it will.
+
+99
+00:07:03,967 --> 00:07:05,267
+Four quick myths.
+
+100
+00:07:05,933 --> 00:07:08,067
+One: AI thinks like a human.
+
+101
+00:07:08,133 --> 00:07:13,867
+Today's AI finds patterns at huge scale, and works very differently from your brain.
+
+102
+00:07:14,333 --> 00:07:16,100
+Two: AI is always right.
+
+103
+00:07:16,133 --> 00:07:23,633
+It can sound confident and be completely wrong. That's called hallucination, so check important facts.
+
+104
+00:07:24,200 --> 00:07:26,167
+Three: AI is brand new.
+
+105
+00:07:26,267 --> 00:07:31,167
+The name was proposed for a Dartmouth workshop held in 1956.
+
+106
+00:07:31,900 --> 00:07:34,767
+What's new is the data and computing power.
+
+107
+00:07:35,233 --> 00:07:39,767
+Four: AI is one thing. It's a whole field with many techniques.
+
+108
+00:07:40,733 --> 00:07:44,667
+Quick recap. AI does tasks that need human intelligence.
+
+109
+00:07:44,700 --> 00:07:47,167
+Machines learn from examples.
+
+110
+00:07:47,333 --> 00:07:51,900
+Deep learning and generative AI are circles inside machine learning.
+
+111
+00:07:51,933 --> 00:07:55,067
+ChatGPT and Claude are LLMs.
+
+112
+00:07:55,133 --> 00:07:57,167
+And AI isn't always right.
+
+113
+00:07:57,733 --> 00:07:59,867
+Now a common interview question:
+
+114
+00:07:59,933 --> 00:08:04,133
+what's the difference between AI, machine learning and deep learning?
+
+115
+00:08:04,633 --> 00:08:10,533
+AI is the broad field of making computers do tasks that need human intelligence.
+
+116
+00:08:10,833 --> 00:08:13,400
+Machine learning is one way to build AI,
+
+117
+00:08:13,433 --> 00:08:18,233
+where the system learns patterns from data instead of hand-written rules.
+
+118
+00:08:18,433 --> 00:08:22,333
+Deep learning is machine learning with many-layered neural networks,
+
+119
+00:08:22,367 --> 00:08:26,367
+and works especially well for images, speech and text.
+
+120
+00:08:27,400 --> 00:08:32,400
+Next lecture, we'll teach our cat detector to actually learn, with zero math.
+
+121
+00:08:33,033 --> 00:08:35,433
+Free notes are linked in the description.
+
+122
+00:08:35,600 --> 00:08:38,433
+Subscribe so you don't miss it. See you there.
+
